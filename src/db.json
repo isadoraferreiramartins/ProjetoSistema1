@@ -1,0 +1,136 @@
+{
+  "clientes": [
+    {
+      "id": "1",
+      "nome": "Fazenda Boa Vista",
+      "cidade": "Muriaé"
+    },
+    {
+      "id": "2",
+      "nome": "Sítio do Cedro",
+      "cidade": "Miraí"
+    },
+    {
+      "id": "1303",
+      "nome": "fazenda teste",
+      "cidade": "Muriaé"
+    },
+    {
+      "id": "9c6d",
+      "nome": "sdfsdf",
+      "cidade": "sfsdfsdfsdf"
+    },
+    {
+      "id": "7858",
+      "nome": "sdfdsfdsf",
+      "cidade": "sdfsdfsdfsd"
+    },
+    {
+      "id": "78bf",
+      "nome": "reinaldo",
+      "cidade": "teste"
+    },
+    {
+      "id": "b431",
+      "nome": "xxxxxxxxxx",
+      "cidade": "xxxxxxxxxxxxx"
+    },
+    {
+      "id": "365c",
+      "nome": "isadora",
+      "cidade": "muriae"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Fertilizante NPK 10-10-10",
+      "preco": 150,
+      "estoque": 50
+    },
+    {
+      "id": "2",
+      "nome": "Semente de Milho (Saco 20kg)",
+      "preco": 420,
+      "estoque": 15
+    }
+  ],
+  "vendas": [
+    {
+      "id": "1",
+      "clienteNome": "Fazenda Boa Vista",
+      "produtoNome": "Fertilizante NPK",
+      "quantidade": 10,
+      "valorTotal": 1500
+    }
+  ],
+  "Fornecedores": [
+    {
+      "id": "1",
+      "nome": "AgroDistribuidora",
+      "contato": "(31) 99999-9999",
+      "endereco": "Rua das Flores, 123 - Muriaé"
+    },
+    {
+      "id": "2",
+      "nome": "Sementes do Campo",
+      "contato": "(31) 98888-8888",
+      "endereco": "Avenida dos Agricultores, 456 - Miraí"
+    },
+    {
+      "id": "dc2f",
+      "nome": "isadora",
+      "contato": "(31) 99999-9999",
+      "endereço": "rua joao,123"
+    },
+    {
+      "id": "f570",
+      "nome": "isadora",
+      "contato": "(31) 99999-9999",
+      "endereço": "rua joao,123"
+    },
+    {
+      "id": "ddf4",
+      "nome": "isadora",
+      "contato": "(31) 99999-9999",
+      "endereço": "rua joao,123"
+    },
+    {
+      "id": "f61f",
+      "nome": "isadora",
+      "contato": "(31) 99999-9999",
+      "endereço": "rua joao,123"
+    },
+    {
+      "id": "be3b",
+      "nome": "isadora",
+      "contato": "(31) 99999-9999",
+      "endereço": "rua joao,123"
+    },
+    {
+      "id": "ee9a",
+      "nome": "isadora",
+      "contato": "(31) 99999-9999",
+      "endereço": "rua joao,123"
+    },
+    {
+      "id": "6f03",
+      "nome": "isadora",
+      "contato": "(31) 99999-9999",
+      "endereço": "rua joao,123"
+    },
+    {
+      "id": "4901",
+      "nome": "isadora",
+      "contato": "(31) 99999-9999",
+      "endereço": "rua joao,123"
+    },
+    {
+      "id": "0436",
+      "nome": "isadora",
+      "contato": "(31) 99999-9999",
+      "endereço": "rua joao,123"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
